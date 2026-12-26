@@ -72,43 +72,43 @@ The global HR document management and digital employee file sector is estimated 
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Stirling-PDF (`Stirling-Tools/Stirling-PDF`)](https://github.com/Stirling-Tools/Stirling-PDF)** [![GitHub stars](https://img.shields.io/github/stars/Stirling-Tools/Stirling-PDF?style=social&color=white)](https://github.com/Stirling-Tools/Stirling-PDF/stargazers)  
+- **[Stirling-PDF (`Stirling-Tools/Stirling-PDF`)](https://github.com/Stirling-Tools/Stirling-PDF)** [![GitHub_Stars](https://img.shields.io/github/stars/Stirling-Tools/Stirling-PDF?style=social&color=white)](https://github.com/Stirling-Tools/Stirling-PDF/stargazers)  
   🚀 Self-hosted, locally-run web-based PDF manipulation suite for merging, splitting, OCRing, redacting, and signing HR packets and employee records.
 
-- **[Paperless-ngx (`paperless-ngx/paperless-ngx`)](https://github.com/paperless-ngx/paperless-ngx)** [![GitHub stars](https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white)](https://github.com/paperless-ngx/paperless-ngx/stargazers)  
+- **[Paperless-ngx (`paperless-ngx/paperless-ngx`)](https://github.com/paperless-ngx/paperless-ngx)** [![GitHub_Stars](https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white)](https://github.com/paperless-ngx/paperless-ngx/stargazers)  
   📄 GPL-3.0 leading open-source Document Management System (DMS) featuring Tesseract OCR, automated rule/ML tagging by employee/correspondent, custom fields, and audit-ready PDF/A archiving.
 
-- **[Nextcloud Hub (`nextcloud/server`)](https://github.com/nextcloud/server)** [![GitHub stars](https://img.shields.io/github/stars/nextcloud/server?style=social&color=white)](https://github.com/nextcloud/server/stargazers)  
+- **[Nextcloud Hub (`nextcloud/server`)](https://github.com/nextcloud/server)** [![GitHub_Stars](https://img.shields.io/github/stars/nextcloud/server?style=social&color=white)](https://github.com/nextcloud/server/stargazers)  
   ☁️ AGPL-3.0 self-hosted content collaboration platform (Box/Google Drive alternative) offering encrypted file storage, granular RBAC sharing, File Access Control rules, retention tagging, and Collabora/OnlyOffice editing.
 
-- **[DocuSeal (`docusealco/docuseal`)](https://github.com/docusealco/docuseal)** [![GitHub stars](https://img.shields.io/github/stars/docusealco/docuseal?style=social&color=white)](https://github.com/docusealco/docuseal/stargazers)  
+- **[DocuSeal (`docusealco/docuseal`)](https://github.com/docusealco/docuseal)** [![GitHub_Stars](https://img.shields.io/github/stars/docusealco/docuseal?style=social&color=white)](https://github.com/docusealco/docuseal/stargazers)  
   ✍️ AGPL-3.0 open-source document signing and fillable PDF builder enabling HR teams to collect e-signatures on offer letters, NDAs, and tax forms with self-hosted storage.
 
-- **[Documenso (`documenso/documenso`)](https://github.com/documenso/documenso)** [![GitHub stars](https://img.shields.io/github/stars/documenso/documenso?style=social&color=white)](https://github.com/documenso/documenso/stargazers)  
+- **[Documenso (`documenso/documenso`)](https://github.com/documenso/documenso)** [![GitHub_Stars](https://img.shields.io/github/stars/documenso/documenso?style=social&color=white)](https://github.com/documenso/documenso/stargazers)  
   🔐 AGPL-3.0 open-source DocuSign alternative providing reusable HR contract templates, multi-party signing chains, cryptographic PDF certificates, and webhook archiving.
 
-- **[Seafile (`haiwen/seafile`)](https://github.com/haiwen/seafile)** [![GitHub stars](https://img.shields.io/github/stars/haiwen/seafile?style=social&color=white)](https://github.com/haiwen/seafile/stargazers)  
+- **[Seafile (`haiwen/seafile`)](https://github.com/haiwen/seafile)** [![GitHub_Stars](https://img.shields.io/github/stars/haiwen/seafile?style=social&color=white)](https://github.com/haiwen/seafile/stargazers)  
   🗂️ High-performance open-source enterprise file sync and share platform with client-side encryption, granular library permissions, and versioned HR document repositories.
 
-- **[CryptPad (`cryptpad/cryptpad`)](https://github.com/cryptpad/cryptpad)** [![GitHub stars](https://img.shields.io/github/stars/cryptpad/cryptpad?style=social&color=white)](https://github.com/cryptpad/cryptpad/stargazers)  
+- **[CryptPad (`cryptpad/cryptpad`)](https://github.com/cryptpad/cryptpad)** [![GitHub_Stars](https://img.shields.io/github/stars/cryptpad/cryptpad?style=social&color=white)](https://github.com/cryptpad/cryptpad/stargazers)  
   🔒 AGPL-3.0 end-to-end encrypted collaboration suite for sensitive HR notes, onboarding checklists, forms, and confidential personnel documents.
 
-- **[OpenSign (`OpenSignLabs/OpenSign`)](https://github.com/OpenSignLabs/OpenSign)** [![GitHub stars](https://img.shields.io/github/stars/OpenSignLabs/OpenSign?style=social&color=white)](https://github.com/OpenSignLabs/OpenSign/stargazers)  
+- **[OpenSign (`OpenSignLabs/OpenSign`)](https://github.com/OpenSignLabs/OpenSign)** [![GitHub_Stars](https://img.shields.io/github/stars/OpenSignLabs/OpenSign?style=social&color=white)](https://github.com/OpenSignLabs/OpenSign/stargazers)  
   📝 AGPL-3.0 self-hosted e-signature and document workflow platform supporting custom branding, audit trails, and automated archiving of signed employee agreements.
 
-- **[Teedy (`sismics/docs`)](https://github.com/sismics/docs)** [![GitHub stars](https://img.shields.io/github/stars/sismics/docs?style=social&color=white)](https://github.com/sismics/docs/stargazers)  
+- **[Teedy (`sismics/docs`)](https://github.com/sismics/docs)** [![GitHub_Stars](https://img.shields.io/github/stars/sismics/docs?style=social&color=white)](https://github.com/sismics/docs/stargazers)  
   🔍 Lightweight open-source document management system with full-text OCR search, tag hierarchies, and workflow routing for small-to-midsize HR teams.
 
-- **[ownCloud Infinite Scale - oCIS (`owncloud/ocis`)](https://github.com/owncloud/ocis)** [![GitHub stars](https://img.shields.io/github/stars/owncloud/ocis?style=social&color=white)](https://github.com/owncloud/ocis/stargazers)  
+- **[ownCloud Infinite Scale - oCIS (`owncloud/ocis`)](https://github.com/owncloud/ocis)** [![GitHub_Stars](https://img.shields.io/github/stars/owncloud/ocis?style=social&color=white)](https://github.com/owncloud/ocis/stargazers)  
   ⚡ Apache-2.0 modern, high-performance cloud-native file storage and collaboration platform written in Go with zero database dependency, Spaces for department isolation, and OIDC SSO.
 
-- **[Docassemble (`jhpyle/docassemble`)](https://github.com/jhpyle/docassemble)** [![GitHub stars](https://img.shields.io/github/stars/jhpyle/docassemble?style=social&color=white)](https://github.com/jhpyle/docassemble/stargazers)  
+- **[Docassemble (`jhpyle/docassemble`)](https://github.com/jhpyle/docassemble)** [![GitHub_Stars](https://img.shields.io/github/stars/jhpyle/docassemble?style=social&color=white)](https://github.com/jhpyle/docassemble/stargazers)  
   🤖 MIT-licensed expert system for guided interviews and automated document assembly (ideal for generating localized offer letters, NDAs, and compliance packets).
 
-- **[Mayan EDMS (`mayan-edms/Mayan-EDMS`)](https://github.com/mayan-edms/Mayan-EDMS)** [![GitHub stars](https://img.shields.io/github/stars/mayan-edms/Mayan-EDMS?style=social&color=white)](https://github.com/mayan-edms/Mayan-EDMS/stargazers)  
+- **[Mayan EDMS (`mayan-edms/Mayan-EDMS`)](https://github.com/mayan-edms/Mayan-EDMS)** [![GitHub_Stars](https://img.shields.io/github/stars/mayan-edms/Mayan-EDMS?style=social&color=white)](https://github.com/mayan-edms/Mayan-EDMS/stargazers)  
   🏛️ GPL-2.0 enterprise-grade Electronic Document Management System built on Django featuring OCR, document versioning, granular role-based permissions, workflow states, and retention policies.
 
-- **[Alfresco Community Edition (`Alfresco/alfresco-community-repo`)](https://github.com/Alfresco/alfresco-community-repo)** [![GitHub stars](https://img.shields.io/github/stars/Alfresco/alfresco-community-repo?style=social&color=white)](https://github.com/Alfresco/alfresco-community-repo/stargazers)  
+- **[Alfresco Community Edition (`Alfresco/alfresco-community-repo`)](https://github.com/Alfresco/alfresco-community-repo)** [![GitHub_Stars](https://img.shields.io/github/stars/Alfresco/alfresco-community-repo?style=social&color=white)](https://github.com/Alfresco/alfresco-community-repo/stargazers)  
   🏢 LGPL-3.0 mature Enterprise Content Management (ECM) platform offering versioned document repositories, metadata schemas, BPM approval workflows, and records governance.
 
 ## ⭐ Star History
